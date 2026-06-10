@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Outils locaux (non nécessaires au déploiement)
+.claude/
+
+# OS
+.DS_Store
+
+# Éditeurs
+.vscode/
+.idea/

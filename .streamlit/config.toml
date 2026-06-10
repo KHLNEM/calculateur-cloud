@@ -1,0 +1,11 @@
+# Theme clair force (charte sobre / corporate) — independant du theme OS.
+[theme]
+base = "light"
+primaryColor = "#E6007E"            # accent magenta signature
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F8FA"
+textColor = "#1B2A4A"               # bleu nuit profond
+font = "sans serif"
+
+[server]
+headless = true
